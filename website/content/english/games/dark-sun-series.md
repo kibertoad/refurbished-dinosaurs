@@ -3,6 +3,7 @@ title: "Dark Sun: Shattered Lands & Wake of the Ravager"
 meta_title: "Dark Sun series restoration"
 description: "SSI's Athas duology, with its Gladiators, Psionicists and famously hostile desert. Work has started on Wake of the Ravager, which is not playable yet."
 status: "early-prototype"
+stacks: ["csharp-monogame"]
 weight: 2
 date: 2026-09-13T00:00:00Z
 repo: "https://github.com/kibertoad/dark-sun-wake-redux"

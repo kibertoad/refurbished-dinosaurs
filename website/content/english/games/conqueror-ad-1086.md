@@ -3,6 +3,7 @@ title: "Conqueror A.D. 1086"
 meta_title: "Conqueror A.D. 1086 restoration"
 description: "Norman England as a fief-management game with real-time battles and first-person jousting. The whole campaign can be played in the rebuild, which does not yet follow the original rule for rule."
 status: "limited-fidelity-playable"
+stacks: ["csharp-monogame"]
 weight: 1
 date: 2026-09-13T00:00:00Z
 repo: "https://github.com/kibertoad/reconqueror1086"

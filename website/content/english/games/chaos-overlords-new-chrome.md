@@ -3,6 +3,7 @@ title: "Chaos Overlords: New Chrome"
 meta_title: "Chaos Overlords: New Chrome - the 1996 strategy game on Windows, Linux and macOS"
 description: "A rewrite of the 1996 turn-based gang-war strategy game, playable start to finish on Windows, Linux and macOS."
 status: "high-fidelity-playable"
+stacks: ["csharp-monogame", "lockstep-server"]
 weight: 1
 date: 2026-09-13T00:00:00Z
 platforms: ["Windows", "Linux", "macOS"]
@@ -33,3 +34,5 @@ It does not yet match the 1996 build rule for rule or pixel for pixel. What the 
 1. Own the original. The [GOG release](https://www.gog.com/en/game/chaos_overlords) is the easiest source.
 2. Download the installer from [GitHub Releases](https://github.com/kibertoad/chaos-overlords-new-chrome/releases).
 3. If setup does not find your install folder, point it there. It checks the original files and imports them locally. The original executable is never run.
+
+The Windows builds are code-signed. The Linux packages are not signed yet, and will get a detached GPG signature. The macOS packages are not signed or notarized yet, so macOS will warn you before opening them.

@@ -1,0 +1,25 @@
+{{ define "main" }}
+  {{ partial "page-header" . }}
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          {{ with partial "stack-games" . }}
+            <div class="bg-light dark:bg-darkmode-light mb-10 rounded-xl p-6">
+              <h2 class="h5 mb-3">Games built on this stack</h2>
+              <ul class="flex flex-wrap gap-x-6 gap-y-2">
+                {{ range . }}
+                  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                {{ end }}
+              </ul>
+            </div>
+          {{ end }}
+          <div class="content">
+            {{ .Content }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}

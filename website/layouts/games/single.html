@@ -48,6 +48,21 @@
                   <dd class="text-text-dark dark:text-darkmode-text-dark">{{ delimit . ", " }}</dd>
                 </div>
               {{ end }}
+              {{ with $.Params.stacks }}
+                <div>
+                  <dt class="text-text-light dark:text-darkmode-text-light text-sm">Built with</dt>
+                  <dd class="text-text-dark dark:text-darkmode-text-dark">
+                    {{- range $i, $name := . }}
+                      {{- $stack := site.GetPage (printf "/technology/%s" $name) }}
+                      {{- if not $stack }}
+                        {{- errorf "%s: stack %q has no page in content/english/technology/" $.File.Path $name }}
+                      {{- end }}
+                      {{- if $i }}, {{ end }}
+                      <a href="{{ $stack.RelPermalink }}">{{ $stack.Title }}</a>
+                    {{- end }}
+                  </dd>
+                </div>
+              {{ end }}
             </dl>
           {{ end }}
 

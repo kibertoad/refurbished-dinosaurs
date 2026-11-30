@@ -1,0 +1,41 @@
+{{ define "main" }}
+  {{ partial "page-header" . }}
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          {{ with .Content }}
+            <div class="content mb-12">{{ . }}</div>
+          {{ end }}
+        </div>
+      </div>
+
+      <div class="row justify-center">
+        {{ range .RegularPages.ByWeight }}
+          {{ $games := partial "stack-games" . }}
+          <div class="md:col-6 lg:col-5 mb-8">
+            <article
+              class="bg-body dark:bg-darkmode-body border-border dark:border-darkmode-border flex h-full flex-col rounded-xl border p-6">
+              <h2 class="h4 mb-2">
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              </h2>
+              <p class="mb-4">{{ .Description }}</p>
+              {{ with $games }}
+                <p class="text-text-light dark:text-darkmode-text-light mb-6 text-sm">
+                  Used by
+                  {{ range $i, $g := . }}{{ if $i }}, {{ end }}<a href="{{ $g.RelPermalink }}">{{ $g.Title }}</a>{{ end }}
+                </p>
+              {{ end }}
+              <div class="mt-auto">
+                <a class="btn btn-outline-primary btn-sm" href="{{ .RelPermalink }}">
+                  {{ T "read_more" | default "Read More" }}
+                </a>
+              </div>
+            </article>
+          </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+{{ end }}

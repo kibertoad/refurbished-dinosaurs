@@ -24,6 +24,8 @@
 - `pnpm-workspace.yaml`, `turbo.json` - workspace members, pnpm policies, task graph
 - `website/config/_default/` - site configuration (params.toml, menus, module imports)
 - `website/content/english/` - content pages
+- `website/content/english/technology/` - one page per technology stack, shared by the games
+  that use it
 - `website/data/` - theme colours, game status definitions, social links
 - `website/layouts/` - custom layout overrides
 - `website/assets/js/` - page scripts (loaded through Hugo's asset pipeline)
@@ -46,6 +48,14 @@
 Each game is one file in `website/content/english/games/`. `status` in the front matter must be
 a key from `website/data/game_status.json`, which drives the badge and the grouping on the games
 page.
+
+`stacks` lists the technology the game is built with, each entry the file name, without `.md`,
+of a page in `website/content/english/technology/` (for example
+`["csharp-monogame", "lockstep-server"]`). Games on the same stack share that page, which lists
+them through `website/layouts/_partials/stack-games.html`, and the game page links to each as
+"Built with". A game on a new stack gets a new page there; the build fails if `stacks` names a
+page that does not exist. Keep anything specific to one game on its own page, and on the stack
+page only what every game using it shares.
 
 ## Writing style
 

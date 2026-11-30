@@ -1,0 +1,3 @@
+{{/* Games whose front matter lists this stack page under `stacks`. Context: a page in the technology section. */}}
+{{ $games := where (site.GetPage "/games").RegularPages "Params.stacks" "intersect" (slice .File.ContentBaseName) }}
+{{ return sort $games "Weight" }}
