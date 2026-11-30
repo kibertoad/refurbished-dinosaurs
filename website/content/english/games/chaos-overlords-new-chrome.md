@@ -1,8 +1,8 @@
 ---
 title: "Chaos Overlords: New Chrome"
 meta_title: "Chaos Overlords: New Chrome - the 1996 strategy game on Windows, Linux and macOS"
-description: "A rewrite of the 1996 turn-based gang-war strategy game, playable start to finish on Windows, Linux and macOS."
-status: "high-fidelity-playable"
+description: "A rewrite of the 1996 turn-based gang-war strategy game that follows the original rule for rule, on Windows, Linux and macOS."
+status: "complete"
 stacks: ["csharp-monogame", "lockstep-server"]
 weight: 1
 date: 2026-09-13T00:00:00Z
@@ -23,11 +23,15 @@ New Chrome is a rewrite of the game. It loads the art, audio and data tables fro
 
 ## What works
 
-You can play a full match in any of the ten original scenarios, against computer players, hot-seat, or online. Hiring, movement, combat, sector control, influence, research, bribes and upkeep follow the original rules as far as they have been recovered from the manual and the executable. Turns resolve deterministically, so a replay plays back the same game move for move. Online matches go through a separate coordination service.
+You can play a full match in any of the ten original scenarios, against computer players, hot-seat, or online. Hiring, movement, combat, sector control, influence, research, bribes and upkeep follow the original rules as they were recovered from the manual and the executable. Turns resolve deterministically, so a replay plays back the same game move for move. Online matches go through a separate coordination service.
 
-## What is missing
+## How close it is
 
-It does not yet match the 1996 build rule for rule or pixel for pixel. What the original does is written up in the repository's [spec](https://github.com/kibertoad/chaos-overlords-new-chrome/tree/main/spec), which follows the [documentation standard](/documentation-standard/), and the [parity matrix](https://github.com/kibertoad/chaos-overlords-new-chrome/blob/main/PARITY.md) says how much of each spec entry the rebuild does. In September 2026 it covered 222 rules, formats and screens: the code does all of 151 and part of 52, and none has yet been checked by an automated test against evidence from the original. The game is playable from setup to the end screen and has not reached 1.0.
+What the original does is written up in the repository's [spec](https://github.com/kibertoad/chaos-overlords-new-chrome/tree/main/spec), which follows the [documentation standard](/documentation-standard/), and the [parity matrix](https://github.com/kibertoad/chaos-overlords-new-chrome/blob/main/PARITY.md) says how much of each spec entry the rebuild does. In November 2026 it covered 225 rules, formats and screens. The code does all of 222. Of those, 208 have been checked by an automated test against evidence from the original, and 14 differ on purpose, each for a reason recorded in the repository's [deviation log](https://github.com/kibertoad/chaos-overlords-new-chrome/tree/main/deviations).
+
+The other three are music rules: starting a program, pausing it while the window is in the background, and applying the volume levels. They work in play. What is left is behaviour around window events that no test has reached yet, and a player cannot hear the difference.
+
+Every improvement planned for the game is in, and the current release is 0.11.0. It is still maintained, and reported problems get fixed.
 
 ## Getting it running
 

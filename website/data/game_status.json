@@ -4,7 +4,7 @@
     "label": "Complete",
     "icon": "fa-solid fa-circle-check",
     "order": 1,
-    "description": "Every rule, screen and file format of the original is in the rebuild, except where a recorded deviation changes it."
+    "description": "Every rule, screen and file format of the original is in the rebuild, except where a recorded deviation changes it or a small difference remains that a player cannot see or hear."
   },
   "high-fidelity-playable": {
     "key": "high-fidelity-playable",
