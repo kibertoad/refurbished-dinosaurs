@@ -49,6 +49,26 @@
   {{ end }}
   <!-- /What we do -->
 
+  <!-- Rights holders -->
+  {{ with .Params.rights_holders }}
+    <section class="section-sm">
+      <div class="container">
+        <div class="row justify-center">
+          <div class="lg:col-8 md:col-10 text-center">
+            <h2 class="mb-6">{{ .title }}</h2>
+            <p class="mb-8 text-lg">{{ .content | markdownify }}</p>
+            {{ with .button }}
+              <a class="btn btn-primary" href="{{ strings.TrimPrefix `/` .link | relLangURL }}">
+                {{ .label }}
+              </a>
+            {{ end }}
+          </div>
+        </div>
+      </div>
+    </section>
+  {{ end }}
+  <!-- /Rights holders -->
+
   <!-- Games -->
   {{ with site.GetPage "/games" }}
     <section class="section-sm">

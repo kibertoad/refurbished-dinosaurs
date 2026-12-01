@@ -33,7 +33,7 @@ The runtimes and their source code are published under the MIT licence. The tech
 
 One thing is forbidden: distributing a runtime from this project together with copyrighted assets from the original game, such as its art, audio, text, data tables or executables. That covers installers, archives, disk images and any other bundle. Our licence cannot permit this, because the assets were never ours to license. They belong to the game's copyright holders, and the only people who may bundle them are those holders and anyone who has their written permission. Everyone else ships the runtime alone, and players supply the game from a copy they own.
 
-If you hold the rights to one of these games, you are welcome to bring it back to market on our runtime. We would be glad to help, and to provide technical support for the games if you would like us to. You can reach us through [Contacts](/contact/).
+If you hold the rights to one of these games, you are welcome to bring it back to market on our runtime. We will do the work of getting it running again at no charge, and can provide technical support for the game afterwards if you would like us to. You can reach us through [Contacts](/contact/).
 
 Game developers are welcome to study our source code and documentation and build commercial games on what they learn there.
 

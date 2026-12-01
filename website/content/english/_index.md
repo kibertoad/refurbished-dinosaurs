@@ -1,11 +1,18 @@
 ---
 banner:
   title: "Old games do not have to go extinct"
-  content: "Refurbished Dinosaurs rebuilds lesser-known PC games from 1990 to 2004 so they run natively on machines that did not exist when they shipped, with no emulator or compatibility wrapper around the original."
+  content: "Refurbished Dinosaurs exists to get the games we are losing back into the hands of players, and the best way to do that is to put them back on sale. We rebuild lesser-known PC games from 1990 to 2004 so they run natively on machines that did not exist when they shipped, with no emulator or compatibility wrapper around the original."
   button:
     enable: true
     label: "See what is playable"
     link: "/games"
+
+rights_holders:
+  title: "If you hold the rights to an old game"
+  content: "Many games from these years are no longer sold because they stopped running on current machines, and nobody could justify the cost of fixing them. If you hold the rights to one, write to us. We will do the work of getting it running again and charge nothing for it. The game stays yours, and you put it back on sale."
+  button:
+    label: "Write to us"
+    link: "/contact"
 
 principles:
   - title: "Accuracy you can check"
