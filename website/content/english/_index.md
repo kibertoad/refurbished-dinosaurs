@@ -14,7 +14,7 @@ principles:
   - title: "Better than you remember it"
     icon: "fa-solid fa-screwdriver-wrench"
     content: "We fix the original's crashes and bugs, and add conveniences such as tooltips and running at a fixed speed instead of as fast as the machine allows. Anything that changes the balance, or that some players would want the old way, sits behind a setting that starts off. Every departure from the original is logged in the repository with the reason for it."
-  - title: "Clean room, from observation"
+  - title: "Clean room, from recovered code"
     icon: "fa-solid fa-microscope"
-    content: "None of the original code is reused. We study what the executable does, write it down in our own words, and write the code from those notes alone, so a restoration is a new program rather than a recompilation or a port. We ship no original art, audio or data either: each restoration imports them from a copy you own, usually the GOG release."
+    content: "We translate the original's code into a form we can read and run, and check the translation against the original one function at a time. It never leaves the researcher's machine. From it we write down what the game does in our own words, and the rebuild is written from those notes by people and agents who have never seen the translation, so none of the original code is in what we ship. We ship no original art, audio or data either: each restoration imports them from a copy you own, usually the GOG release."
 ---
