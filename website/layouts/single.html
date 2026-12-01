@@ -7,6 +7,9 @@
   {{ if $inMethod }}
     {{ partial "method-nav" . }}
   {{ end }}
+  {{ with .Params.audiences }}
+    {{ partial "audience-nav" $ }}
+  {{ end }}
 
 
   <section class="section-sm">

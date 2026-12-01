@@ -2,49 +2,50 @@
 
 # main menu
 [[main]]
-name = "Games"
-url = "/games"
+name = "Blog"
+url = "/blog"
 weight = 1
 
 [[main]]
-name = "Wishlist"
-url = "/wishlist"
+name = "Games"
+url = "/games"
 weight = 2
-
-[[main]]
-name = "Methodology"
-url = "/methodology"
-weight = 3
-
-[[main]]
-name = "Technology"
-url = "/technology"
-weight = 4
 
 [[main]]
 name = "Philosophy"
 url = "/philosophy"
+weight = 3
+
+[[main]]
+name = "Methodology"
+url = "/methodology"
+weight = 4
+
+[[main]]
+name = "Collaborate"
+url = "/collaborate"
 weight = 5
-
-[[main]]
-name = "Colleagues"
-url = "/colleagues"
-weight = 6
-
-[[main]]
-name = "Blog"
-url = "/blog"
-weight = 7
 
 [[main]]
 name = "Support us"
 url = "/support"
-weight = 8
+weight = 6
+
+[[main]]
+name = "Colleagues"
+url = "/colleagues"
+weight = 7
 
 [[main]]
 name = "Contacts"
 url = "/contact"
-weight = 9
+weight = 8
+
+# The wishlist is not finished, so it is left out of the menus for now.
+# [[main]]
+# name = "Wishlist"
+# url = "/wishlist"
+# weight = 9
 
 
 # the three pages that set out how a restoration is done, linked from each other's headers
@@ -72,51 +73,52 @@ summary = "The file layout, IDs, statuses and checks that every game's spec foll
 
 # footer menu
 [[footer]]
-name = "Games"
-url = "/games"
+name = "Blog"
+url = "/blog"
 weight = 1
 
 [[footer]]
-name = "Wishlist"
-url = "/wishlist"
+name = "Games"
+url = "/games"
 weight = 2
-
-[[footer]]
-name = "Methodology"
-url = "/methodology"
-weight = 3
-
-[[footer]]
-name = "Technology"
-url = "/technology"
-weight = 4
 
 [[footer]]
 name = "Philosophy"
 url = "/philosophy"
+weight = 3
+
+[[footer]]
+name = "Methodology"
+url = "/methodology"
+weight = 4
+
+[[footer]]
+name = "Collaborate"
+url = "/collaborate"
 weight = 5
-
-[[footer]]
-name = "Colleagues"
-url = "/colleagues"
-weight = 6
-
-[[footer]]
-name = "Blog"
-url = "/blog"
-weight = 7
 
 [[footer]]
 name = "Support us"
 url = "/support"
-weight = 8
+weight = 6
+
+[[footer]]
+name = "Colleagues"
+url = "/colleagues"
+weight = 7
 
 [[footer]]
 name = "Contacts"
 url = "/contact"
-weight = 9
+weight = 8
 
 [[footer]]
 name = "Privacy"
 url = "/privacy-policy"
-weight = 10
+weight = 9
+
+# The wishlist is not finished, so it is left out of the menus for now.
+# [[footer]]
+# name = "Wishlist"
+# url = "/wishlist"
+# weight = 10

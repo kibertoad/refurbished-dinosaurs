@@ -1,0 +1,21 @@
+{{/* Cards at the top of a page that is written for several kinds of reader,
+     each linking to that reader's section. Context: a page whose front matter
+     has an "audiences" list of {title, summary, anchor}. */}}
+<nav class="container mt-8" aria-label="Sections of this page">
+  <div class="row justify-center">
+    <div class="lg:col-10">
+      <ul class="grid gap-4 md:grid-cols-3">
+        {{ range .Params.audiences }}
+          <li>
+            <a
+              class="border-border dark:border-darkmode-border hover:border-primary dark:hover:border-darkmode-primary bg-body dark:bg-darkmode-body block h-full rounded-xl border p-5"
+              href="#{{ .anchor }}">
+              <span class="h5 text-dark dark:text-darkmode-dark block">{{ .title }}</span>
+              <span class="text-text-light dark:text-darkmode-text-light mt-2 block text-sm">{{ .summary }}</span>
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</nav>
